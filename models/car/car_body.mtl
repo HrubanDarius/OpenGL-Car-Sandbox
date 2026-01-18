@@ -1,0 +1,75 @@
+# Blender 5.0.1 MTL File: 'Car.blend'
+# Culori modificate pentru un aspect modern
+
+newmtl Black
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.02 0.02 0.02
+Ks 0.1 0.1 0.1
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Body
+# Albastru Electric (fostul Rosu)
+Ns 300.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.350000 0.800000
+Ks 0.800000 0.800000 0.800000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Bottom
+Kd 0.01 0.01 0.01
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+d 1.000000
+illum 1
+
+newmtl Bumpers
+# Aspect de Argintiu/Chrome
+Ns 400.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.750000 0.750000 0.750000
+Ks 1.000000 1.000000 1.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Lights
+Kd 1.000000 1.000000 0.850000
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+d 1.000000
+illum 2
+
+newmtl Tires
+# Negru Mat
+Ns 10.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.050000 0.050000 0.050000
+Ks 0.010000 0.010000 0.010000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Wheels
+# Gunmetal (Gri inchis metalizat)
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.150000 0.150000 0.150000
+Ks 0.600000 0.600000 0.600000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Window
+# Geamuri fumurii
+Ns 500.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.020000 0.020000 0.050000
+Ks 1.000000 1.000000 1.000000
+Ni 1.500000
+d 0.600000
+illum 2
